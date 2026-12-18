@@ -18,7 +18,7 @@
 
 <!-- SOCIALS & BADGES -->
 <a href="https://waveframe.com.ar/" target="_blank">
-  <img src="https://img.shields.io/badge/WaveFrame_Studio-0d1117?style=for-the-badge&logo=safari&logoColor=38B2AC" alt="WaveFrame Studio">
+  <img src="https://img.shields.io/badge/WaveFrame_Studio-0d1117?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgNTAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwMGY1YTAiLz48c3RvcCBvZmZzZXQ9IjUwJSIgc3RvcC1jb2xvcj0iIzAwZDlmNSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2UwMjRmZiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik04IDI2IFE1MCAtOCA5MiAyNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2cpIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik04IDQzIFE1MCA0IDkyIDQzIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iOS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=" alt="WaveFrame Studio">
 </a>
 <a href="mailto:ramiroalejandrolacci19@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
@@ -57,7 +57,7 @@ I am the founder of **[WaveFrame Studio](https://waveframe.com.ar/)**, where I c
 
 ## 🚀 { Technologies and Tools }
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,python,django,ruby,rails,postgresql,supabase,html,css,git,github&perline=8" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,threejs,nodejs,python,fastapi,postgresql,supabase,html,css,pnpm,docker,netlify,vercel,git,github&perline=10" alt="tech stack">
 
 </div>
 

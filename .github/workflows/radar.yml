@@ -31,9 +31,11 @@ jobs:
       - name: Skill radar
         run: python scripts/radar.py --data assets/skills.json -o assets/radar
 
-      # Hand-authored contract & language stack radar (edit assets/langmix.json)
+      # Live language mix from GitHub repositories
       - name: Language radar
-        run: python scripts/radar.py --data assets/langmix.json -o assets/radar-langs --values
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/radar.py --github "${{ github.repository_owner }}" -o assets/radar-langs --values
 
       # Self-hosted stat and repo cards. These replace github-readme-stats and
       # github-profile-trophy, whose shared public instances return 503 and 402.
